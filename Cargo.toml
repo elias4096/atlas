@@ -1,0 +1,9 @@
+[package]
+name = "atlas"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+axum = "0.8.9"
+uuid = { version = "1.23.1", features = ["v4", "serde"] }
