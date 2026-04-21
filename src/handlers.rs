@@ -27,6 +27,7 @@ pub async fn create_image(headers: HeaderMap, body: Bytes) -> Response {
     // Generate uniqe id.
     let id = Uuid::new_v4();
 
+    // Todo: Does not work in container.
     // Create 'storage' folder if not exists.
     if fs::create_dir_all("storage").await.is_err() {
         return StatusCode::INTERNAL_SERVER_ERROR.into_response();
